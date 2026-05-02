@@ -1,0 +1,6 @@
+Sales Analysis Report
+----------------------
+Total Revenue: ₹12,365,048.00
+Best-Selling Product: Laptop
+Top Revenue Product: Laptop
+Average Order Value: ₹123,650.48
